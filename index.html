@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PELITA PURNAMA — Terang dalam Setiap Koneksi</title>
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-brand">
+                <img src="logo.png" alt="Logo Pelita Purnama" class="nav-logo">
+                <span class="nav-brand-text">PELITA <span>PURNAMA</span></span>
+            </a>
+            <div class="nav-links">
+                <a href="#paket">Paket</a>
+                <a href="#reseller">Reseller</a>
+                <a href="#keunggulan">Keunggulan</a>
+                <a href="https://wa.me/6287777786260" target="_blank" class="nav-cta">Chat WA</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero">
+        <div class="hero-container">
+            <div class="hero-left">
+                <span class="hero-badge">⚡ Layanan 24 Jam • Aktivasi Instan</span>
+                <h1>Terang dalam <span class="highlight">Setiap Koneksi</span></h1>
+                <p class="hero-desc">Paket data XL & AXIS termurah, cepat, dan terpercaya. Nikmati koneksi tanpa hambatan dengan harga bersahabat dan proses instan.</p>
+                <div class="hero-actions">
+                    <a href="#paket" class="btn-primary">Lihat Paket</a>
+                    <a href="https://wa.me/6287777786260" target="_blank" class="btn-outline">Hubungi WhatsApp</a>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="hero-logo-wrap">
+                    <img src="logo.png" alt="Logo Resmi Pelita Purnama" class="hero-logo">
+                </div>
+                <div class="stat-card">
+                    <div class="stat-item">
+                        <span class="stat-num">10K+</span>
+                        <span class="stat-label">Transaksi Sukses</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">24/7</span>
+                        <span class="stat-label">Layanan Aktif</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">100%</span>
+                        <span class="stat-label">Aktivasi Instan</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- KEUNGGULAN -->
+    <section class="features" id="keunggulan">
+        <div class="container">
+            <h2 class="section-title">Kenapa Memilih Pelita Purnama?</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Cepat & Instan</h3>
+                    <p>Paket langsung aktif setelah pembayaran dikonfirmasi. Tanpa menunggu lama.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Aman & Terpercaya</h3>
+                    <p>Transaksi tercatat rapi, layanan responsif, dan sudah dipercaya banyak pelanggan.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>Harga Termurah</h3>
+                    <p>Harga bersaing dengan kualitas jaringan XL-AXIS yang stabil dan luas.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🤝</div>
+                    <h3>Dukungan Penuh</h3>
+                    <p>Tim kami siap membantu via WhatsApp setiap saat, termasuk untuk mitra reseller.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAKET -->
+    <main class="container" id="paket">
+        <h2 class="section-title">Pilihan Paket Data</h2>
+        <p class="section-subtitle">Cari paket sesuai kuota yang kamu butuhkan. Stok ready diutamakan.</p>
+
+        <!-- KOLOM PENCARIAN KUOTA -->
+        <div class="search-bar single">
+            <div class="search-field">
+                <label for="cariGB">Cari Kuota (GB)</label>
+                <input type="number" id="cariGB" placeholder="Contoh: 13 atau 30" min="0">
+            </div>
+            <button class="btn-reset-search" onclick="resetPencarian()">Reset</button>
+        </div>
+
+        <!-- TAB PROVIDER -->
+        <div class="provider-tabs" id="providerTabs"></div>
+
+        <!-- KATALOG -->
+        <div class="paket-list" id="paketList"></div>
+
+        <div id="pesan" class="pesan"></div>
+    </main>
+
+    <!-- BANNER RESELLER -->
+    <section class="reseller" id="reseller">
+        <div class="reseller-inner">
+            <span class="badge-reseller">PELUANG BISNIS</span>
+            <h2>Open Reseller & Dropshiper</h2>
+            <p>Bangun bisnis paket data XL-AXIS dengan margin maksimal. Harga grosir khusus, aktivasi instan, dan dukungan penuh untuk Anda yang ingin memulai usaha sendiri.</p>
+            <div class="reseller-benefits">
+                <div class="benefit">✅ Tanpa stok barang</div>
+                <div class="benefit">✅ Aktivasi instan</div>
+                <div class="benefit">✅ Komisi menguntungkan</div>
+                <div class="benefit">✅ Dukungan penuh 24 jam</div>
+            </div>
+            <a href="https://wa.me/6287777786260?text=Halo%20Pelita%20Purnama,%20saya%20ingin%20mendaftar%20menjadi%20reseller" target="_blank" class="btn-reseller">Daftar Reseller Sekarang</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <img src="logo.png" alt="Logo Pelita Purnama" class="footer-logo">
+            <h3>PELITA PURNAMA</h3>
+            <p>Terang dalam Setiap Koneksi</p>
+            <p class="kontak">
+                WhatsApp / HP: <a href="https://wa.me/6287777786260" target="_blank">087777786260</a>
+            </p>
+            <p class="copyright">&copy; 2026 PELITA PURNAMA. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- MODAL PEMBELIAN -->
+    <div class="modal-overlay" id="modalBeli">
+        <div class="modal-box">
+            <button class="modal-close" onclick="tutupModal()">&times;</button>
+            <span class="modal-badge">KONFIRMASI PESANAN</span>
+            <h3 class="modal-title" id="modalNamaPaket">Nama Paket</h3>
+            <p class="modal-harga" id="modalHarga">Rp 0</p>
+            <p class="modal-desc" id="modalDetail">Detail paket</p>
+
+            <div class="modal-field">
+                <label for="inputNomor">Nomor HP XL / AXIS</label>
+                <input type="tel" id="inputNomor" placeholder="Contoh: 087777786260" maxlength="13" inputmode="numeric" autocomplete="off">
+                <p class="modal-error" id="modalError"></p>
+            </div>
+
+            <div class="modal-actions">
+                <button class="btn-modal-cancel" onclick="tutupModal()">Batal</button>
+                <button class="btn-modal-submit" id="btnLanjut" onclick="lanjutBeli()">Lanjutkan Pembayaran</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
